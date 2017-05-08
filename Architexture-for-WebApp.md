@@ -16,8 +16,8 @@ So here is sort of what I envision for the layout of Nordic Numbers:
 |--------------------------------------------------------------------|
 ```
 And I was thinking about colors, and I am liking the following color palette currently:
-- D4D4D4
-- 009AFF
-- 4684A9
-- 79CAEA
-- FFFFFF
+- #D4D4D4
+- #009AFF
+- #4684A9
+- #79CAEA
+- #FFFFFF
