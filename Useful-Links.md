@@ -11,6 +11,7 @@
 [Useful JS Testing Article](https://medium.com/powtoon-engineering/a-complete-guide-to-testing-javascript-in-2017-a217b4cd5a2a?imm_mid=0f12fb&cmp=em-web-na-na-newsltr_20170426)
 
 [Useful Tut about getting data into React from external source](http://mediatemple.net/blog/tips/loading-and-using-external-data-in-react/)
+
 [Part 2 of getting data into React from external source](https://css-tricks.com/learning-react-container-components/)
 
 Next API tut:
