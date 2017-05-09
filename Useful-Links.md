@@ -1,6 +1,6 @@
 
 
-Useful links:
+*Useful links:*
 
 [https://www.davidmeents.com/blog/react-node-tutorial-creating-a-restful-api-with-express/](https://www.davidmeents.com/blog/react-node-tutorial-creating-a-restful-api-with-express/)
 
@@ -9,6 +9,8 @@ Useful links:
 [https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-16-04](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-16-04)
 
 [Useful JS Testing Article](https://medium.com/powtoon-engineering/a-complete-guide-to-testing-javascript-in-2017-a217b4cd5a2a?imm_mid=0f12fb&cmp=em-web-na-na-newsltr_20170426)
+
+[Useful Tut about getting data into React from external source](http://mediatemple.net/blog/tips/loading-and-using-external-data-in-react/)
 
 Next API tut:
 [Scotch.io Mongo Express API](https://scotch.io/tutorials/build-a-restful-api-using-node-and-express-4)
