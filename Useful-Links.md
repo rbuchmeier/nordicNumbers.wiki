@@ -16,3 +16,5 @@
 
 Next API tut:
 [Scotch.io Mongo Express API](https://scotch.io/tutorials/build-a-restful-api-using-node-and-express-4)
+
+[Redux with API tut](https://www.davidmeents.com/blog/manage-state-connect-to-api-redux-axios/)
