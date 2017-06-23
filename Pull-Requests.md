@@ -10,6 +10,11 @@ Then, go to this repo on github, and click 'New Pull Request'
 - Add reviewers
 - Click 'Create Pull Request'
 # Reviewing a Pull Request
-Don't really know this workflow well, but here is the idea:
-- Take a careful look at all of the code. If you don't understand some of it, speak up. It's possible there is a bug, or poor coding conventions, or just useful knowledge to be gained by either party. (Feel free to review the code by using `git checkout <name_of_branch>`)
-- Once you approve the PR, do not merge it yourself, let the person who started the PR merge.
+- Click on the 'Files changed' tab
+- Review the code, and be sure you understand all of it. (Feel free to review the code by using `git checkout <name_of_branch>`)
+- Click 'Review changes'
+- Feel free to leave a comment
+- Then choose one of the following Three Options:
+ - Comment: If you want to gain some more understand of the code
+ - Approve: If you understand the code, and feel it is ready to be merged
+ - Request Changes: You see there is something you feel may be wrong with the code.
