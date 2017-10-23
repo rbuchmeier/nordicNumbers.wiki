@@ -9,7 +9,9 @@ Then, go to this repo on github, and click 'New Pull Request'
 - Write an accurate title and description, including any issues this PR (Pull Request) solves.
 - Add reviewers
 - Click 'Create Pull Request'
+
 # Reviewing a Pull Request
+This is a good article. [Human Code Reviews](https://mtlynch.io/human-code-reviews-1/?imm_mid=0f75d0&cmp=em-prog-na-na-newsltr_20171021).
 - Click on the 'Files changed' tab
 - Review the code, and be sure you understand all of it. (Feel free to review the code by using `git checkout <name_of_branch>`)
 - Click 'Review changes'
